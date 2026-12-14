@@ -1,0 +1,6 @@
+{
+  "name": "SATTVA — The Essence of Battery Health",
+  "description": "AI-Powered Smartphone Battery Intelligence Platform using MLPRegressor neural network regression, interactive What-If analytics, batch CSV diagnostics, and PDF report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

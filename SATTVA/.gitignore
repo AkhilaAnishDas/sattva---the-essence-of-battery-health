@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+database/*.db
+reports/*.pdf
+.pytest_cache/
+.DS_Store

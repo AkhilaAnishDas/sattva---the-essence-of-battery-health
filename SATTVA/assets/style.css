@@ -1,0 +1,43 @@
+/* SATTVA Luxury Sustainable Tech Design System */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+html, body, [class*="css"] {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.sattva-hero {
+  background-color: #102D27;
+  color: #FAF9F4;
+  border: 1px solid #1E493F;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.sattva-card {
+  border-radius: 14px;
+  padding: 1.25rem;
+  border: 1px solid rgba(23, 107, 82, 0.22);
+  margin-bottom: 1rem;
+}
+
+.sattva-metric-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.sattva-footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(23, 107, 82, 0.2);
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  opacity: 0.88;
+}

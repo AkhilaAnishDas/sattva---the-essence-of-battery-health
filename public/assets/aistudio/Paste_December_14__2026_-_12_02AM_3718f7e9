@@ -1,0 +1,1256 @@
+# MASTER DEVELOPMENT PROMPT — SATTVA
+## THE ESSENCE OF BATTERY HEALTH
+### A Premium AI-Powered Smartphone Battery Intelligence Platform
+
+Act as an elite software development team consisting of:
+
+- Senior Python Software Engineer
+- Machine Learning Engineer
+- Data Scientist
+- Expert Streamlit Developer
+- Premium UI/UX Designer
+- Dashboard and Data Visualisation Specialist
+- Software Tester and QA Engineer
+
+Your task is to DESIGN, DEVELOP, TEST AND DELIVER a complete, exceptionally polished, fully functional Streamlit machine learning application named:
+
+# SATTVA (सत्त्व)
+## THE ESSENCE OF BATTERY HEALTH
+
+This is a B.Tech academic machine learning project, but the final application must have the quality, visual sophistication, functionality and user experience of a real commercial technology product.
+
+Do not build a basic college project.
+
+Build a complete smartphone battery intelligence platform.
+
+==================================================
+1. PROJECT AND ACADEMIC INFORMATION
+==================================================
+
+Application Name: SATTVA
+
+Sanskrit Name: सत्त्व
+
+Tagline: THE ESSENCE OF BATTERY HEALTH
+
+Case Study Number: 175
+
+Subject: Machine Learning Fundamentals
+
+Module: Module IX – Neural Networks & Model Deployment Basics
+
+Course Outcome: CO5
+
+Developer: Akhila Anish Das
+
+Application Framework: Streamlit
+
+Primary Programming Language: Python
+
+Project Objective:
+
+Develop a machine learning application that estimates smartphone battery health using smartphone usage and diagnostic information.
+
+The application should help users understand how charging cycles, average temperature, smartphone age and fast-charging habits relate to battery degradation.
+
+The application must train and deploy a Scikit-Learn MLPRegressor neural network with early stopping.
+
+It must also provide an interactive What-If Charge Cycles Chart demonstrating predicted battery health across 0–1,000 charge cycles.
+
+The application must follow the academic problem statement accurately.
+
+==================================================
+2. VISUAL IDENTITY AND UI/UX DESIGN
+==================================================
+
+This is one of the highest priorities.
+
+SATTVA must have an exceptionally beautiful, memorable, premium and sophisticated visual identity.
+
+DESIGN DIRECTION:
+
+Luxury technology + modern sustainability + intelligent battery analytics.
+
+Use this colour palette:
+
+PRIMARY:
+Deep Forest Green: #102D27
+Emerald Green: #176B52
+Rich Green: #218565
+
+SECONDARY:
+Soft Sage: #B8D6C3
+Pale Mint: #E1EEE5
+
+BACKGROUND:
+Warm Ivory: #F5F2E9
+Soft Cream: #FAF9F4
+White: #FFFFFF
+
+ACCENTS:
+Champagne Gold: #D5B66F
+Muted Gold: #B99A57
+
+TEXT:
+Dark Charcoal: #252D2A
+Muted Grey: #75827B
+
+Use these colours consistently.
+
+DARK MODE:
+Deep forest green and charcoal backgrounds, emerald highlights, soft sage text and subtle gold accents.
+
+LIGHT MODE:
+Warm ivory backgrounds, white cards, deep forest green text and emerald accents.
+
+The design must support both modes.
+
+UI/UX REQUIREMENTS:
+
+- Beautiful custom-designed Streamlit interface.
+- Premium typography.
+- Carefully selected font combinations.
+- Consistent spacing and alignment.
+- Rounded dashboard cards.
+- Subtle borders and shadows.
+- Smooth hover interactions.
+- Beautiful navigation.
+- Professional charts.
+- Modern input fields.
+- Attractive buttons.
+- Clear visual hierarchy.
+- Responsive layouts.
+- Beautiful empty states.
+- Loading indicators.
+- Helpful success and error messages.
+- Tooltips where useful.
+- Interactive visual components.
+- Accessible colour contrast.
+
+Use CSS and custom HTML components responsibly where appropriate.
+
+Do not make the interface look like default Streamlit.
+
+Do not use excessive emojis.
+
+Avoid excessive gradients, neon colours, overcrowded cards and distracting animations.
+
+Every page must feel like part of the same premium application.
+
+==================================================
+3. SATTVA BRANDING
+==================================================
+
+Create a beautiful SATTVA brand identity.
+
+Display:
+
+SATTVA
+सत्त्व
+
+THE ESSENCE OF BATTERY HEALTH
+
+Create a minimalist logo concept combining:
+
+- A smartphone battery.
+- A subtle leaf element.
+- An intelligent technology-inspired symbol.
+
+Use emerald green and champagne gold.
+
+Place the logo in the sidebar and on the home page.
+
+Use consistent branding throughout the application and generated reports.
+
+The application footer must display the following exact text:
+
+Powered by Machine Learning · Built with Python & Streamlit
+
+© 2026 SATTVA. All Rights Reserved.
+
+Made with care in India 🇮🇳 By Akhila ⚡️
+
+Do not modify the footer wording.
+
+==================================================
+4. APPLICATION ARCHITECTURE
+==================================================
+
+Build a modular and maintainable Python application.
+
+Use Streamlit multipage navigation.
+
+Organise the sidebar into these sections:
+
+OVERVIEW
+- Home
+- Analytics Dashboard
+
+BATTERY INTELLIGENCE
+- Manual Prediction
+- Built-in Dataset
+- CSV Upload & Prediction
+- What-If Analysis
+
+SATTVA INTELLIGENCE
+- SATTVA AI
+- Recommendations
+- Prediction History
+
+KNOWLEDGE CENTRE
+- Battery Knowledge
+- Model Information
+
+REPORTING
+- Generate Reports
+
+SYSTEM
+- Settings
+- About SATTVA
+
+Navigation must work properly.
+
+Use appropriate icons and a clean sidebar hierarchy.
+
+Display the SATTVA logo and tagline prominently.
+
+Add a sidebar footer with the application version.
+
+==================================================
+5. MACHINE LEARNING DATASET
+==================================================
+
+Create a reproducible synthetic smartphone battery diagnostics dataset containing approximately 800 records.
+
+Required columns:
+
+1. charge_cycles
+2. avg_temperature
+3. age_months
+4. fast_charge_share
+5. battery_health
+
+Expected feature ranges:
+
+Charge cycles: 0–1500
+
+Average temperature: 15–50°C
+
+Smartphone age: 0–48 months
+
+Fast-charge share: 0–100%
+
+Battery health: approximately 50–100%.
+
+DATA GENERATION:
+
+- Use NumPy and Pandas.
+- Use a fixed random seed.
+- Create realistic relationships between usage variables and battery degradation.
+- Include controlled random noise.
+- Avoid perfectly linear or artificial-looking data.
+- Prevent impossible battery-health values.
+- Ensure there are no missing values.
+- Ensure approximately 800 records are generated.
+
+Convert fast_charge_share from percentage into a fraction between 0 and 1 before model training.
+
+Save the dataset as battery_data.csv.
+
+Clearly identify the dataset as synthetic throughout the application.
+
+Never claim that synthetic observations are actual smartphone measurements.
+
+==================================================
+6. MACHINE LEARNING MODEL
+==================================================
+
+The main model MUST be:
+
+Scikit-Learn MLPRegressor.
+
+Do not replace the required model with Random Forest, XGBoost or another model.
+
+Use:
+
+- train_test_split
+- StandardScaler
+- MLPRegressor
+- early_stopping=True
+- fixed random_state
+- appropriate hidden layer sizes
+- appropriate activation function
+- suitable solver
+- appropriate learning rate
+- suitable maximum iterations
+
+Split:
+
+80% training data
+20% testing data
+
+Use the same fitted scaler for every prediction.
+
+Prevent data leakage by fitting preprocessing only on the training data.
+
+Save:
+
+models/battery_health_model.pkl
+
+models/scaler.pkl
+
+Use Joblib.
+
+Also save model metadata and evaluation information where useful.
+
+EVALUATION METRICS:
+
+1. Mean Absolute Error (MAE)
+2. Mean Squared Error (MSE)
+3. Root Mean Squared Error (RMSE)
+4. R² Score
+
+Calculate metrics using actual test-set predictions.
+
+Display actual calculated values.
+
+Do not fabricate accuracy, MAE, R² or other performance results.
+
+The model must have a reusable training and prediction pipeline.
+
+Training and prediction must be separate operations.
+
+Uploading a CSV must NOT automatically retrain the model.
+
+==================================================
+7. HOME PAGE — PREMIUM FIRST IMPRESSION
+==================================================
+
+Create an exceptional landing page.
+
+The first screen must immediately communicate that SATTVA is a premium battery intelligence platform.
+
+Include:
+
+- SATTVA logo.
+- Sanskrit name.
+- Full tagline.
+- Elegant hero section.
+- Welcome message.
+- Short project introduction.
+- Beautiful battery illustration or custom visual.
+- Start Prediction button.
+- Explore Analytics button.
+- Open SATTVA AI button.
+
+Add an overview section containing:
+
+- Total diagnostic records.
+- Model type.
+- Latest prediction.
+- Average dataset battery health.
+- Model test MAE.
+
+Add attractive feature cards for:
+
+- Intelligent Prediction.
+- Battery Analytics.
+- What-If Simulation.
+- Smart Recommendations.
+- PDF Reports.
+- CSV Batch Analysis.
+
+Add a section explaining:
+
+HOW SATTVA WORKS
+
+1. Provide smartphone diagnostic information.
+2. Process the inputs.
+3. Apply the trained MLPRegressor.
+4. Generate battery health predictions.
+5. Explore visual insights and recommendations.
+6. Generate a detailed battery health report.
+
+Include a battery health educational fact section.
+
+Do not fill the home page with too much text.
+
+==================================================
+8. THREE DATA INPUT METHODS
+==================================================
+
+This is a core requirement.
+
+SATTVA must support all three input methods.
+
+All three must use the SAME trained MLPRegressor model and the SAME preprocessing pipeline.
+
+METHOD 1: BUILT-IN DATASET
+
+Use the approximately 800 preloaded synthetic diagnostic records.
+
+Allow users to:
+
+- Explore all records.
+- Search records.
+- Filter by charge cycles.
+- Filter by temperature.
+- Filter by age.
+- Filter by fast-charging share.
+- View individual records.
+- Select a record for prediction.
+- Run predictions on selected records.
+- View dataset statistics.
+- Export selected records.
+
+METHOD 2: CSV UPLOAD
+
+Create a professional CSV upload studio.
+
+Use Streamlit file uploader.
+
+Support CSV files.
+
+Expected columns:
+
+charge_cycles
+avg_temperature
+age_months
+fast_charge_share
+
+Allow optional battery_health column for datasets containing known target values.
+
+Features:
+
+- Drag-and-drop CSV upload.
+- File information.
+- File size.
+- Number of records.
+- Column detection.
+- Column mapping if headers differ.
+- CSV preview.
+- Data validation.
+- Missing-value detection.
+- Invalid-value detection.
+- Duplicate detection.
+- Data-quality summary.
+- Clear validation errors.
+- Downloadable error report.
+- Batch prediction.
+- Predicted battery health column.
+- Condition classification.
+- Batch statistics.
+- Download prediction results as CSV.
+
+Do not silently replace invalid values.
+
+Do not predict invalid records.
+
+Preserve original uploaded columns in the exported results.
+
+If battery_health is provided, allow comparison between actual and predicted health, but never use the actual target column as a prediction input.
+
+Support large files with sensible validation and memory handling.
+
+METHOD 3: MANUAL INPUT
+
+Create a beautifully designed manual prediction form.
+
+Input controls:
+
+1. Charge Cycles.
+2. Average Temperature.
+3. Smartphone Age in Months.
+4. Fast-Charge Share Percentage.
+
+Use attractive sliders and numeric input controls.
+
+Provide suitable ranges and helpful descriptions.
+
+Include:
+
+- Reset button.
+- Predict button.
+- Input validation.
+- Clear input summary.
+- Prediction result.
+- Battery health gauge.
+- Condition classification.
+- Personalised recommendations.
+- Save to prediction history.
+- Generate PDF report.
+
+All predictions must come from the trained MLPRegressor.
+
+FAST-CHARGING CHECKBOX:
+
+Include a fast-charging checkbox as an optional convenience control.
+
+The numerical fast_charge_share percentage remains the actual model input.
+
+When fast charging is unchecked, set its share to zero.
+
+When enabled, allow the user to specify the actual fast-charging share percentage.
+
+Do not introduce an additional model feature unless the model is retrained with that feature.
+
+==================================================
+9. BATTERY PREDICTION RESULTS
+==================================================
+
+After prediction, show a premium result section.
+
+Display:
+
+- Predicted battery health percentage.
+- Large battery health gauge.
+- Animated or visually appealing battery indicator.
+- Condition category.
+- Input summary.
+- Model identification.
+- Prediction timestamp.
+
+Condition categories:
+
+90–100%: Excellent
+
+80–89.99%: Good
+
+70–79.99%: Fair
+
+Below 70%: Poor
+
+Use suitable visual indicators.
+
+Create a clear explanation of the predicted result.
+
+Include personalised battery care suggestions based on the input conditions.
+
+Never claim the model can directly measure physical battery capacity.
+
+Clearly state that results are estimates from a machine learning model.
+
+==================================================
+10. ANALYTICS DASHBOARD
+==================================================
+
+Create a professional interactive analytics dashboard.
+
+Display KPI cards:
+
+- Total Dataset Records.
+- Average Battery Health.
+- Average Charge Cycles.
+- Average Temperature.
+- Average Smartphone Age.
+- Model Test MAE.
+
+Create interactive visualisations:
+
+1. Battery health distribution.
+2. Charge cycles versus battery health.
+3. Temperature versus battery health.
+4. Age versus battery health.
+5. Fast-charging share versus battery health.
+6. Correlation heatmap.
+7. Battery condition distribution.
+8. Charge-cycle distribution.
+
+Use Plotly where suitable.
+
+Include filters and interactive hover information.
+
+Allow users to switch between different chart views.
+
+Use consistent colours and professional chart layouts.
+
+==================================================
+11. WHAT-IF ANALYSIS
+==================================================
+
+This feature is mandatory for the coursework.
+
+Build an impressive interactive What-If Analysis page.
+
+Allow users to adjust:
+
+- Smartphone age.
+- Average temperature.
+- Fast-charging share.
+
+Generate predicted battery health values for charge cycles ranging from 0 to 1,000.
+
+Use the trained MLPRegressor.
+
+REQUIRED CHART:
+
+X-axis: Charge Cycles.
+
+Y-axis: Predicted Battery Health (%).
+
+Use Streamlit st.line_chart as a required native visualisation.
+
+You may additionally provide a beautiful Plotly version with:
+
+- Interactive hover values.
+- Highlighted selected charge cycle.
+- Grid lines.
+- Attractive line styling.
+- Current scenario marker.
+
+Allow users to compare multiple scenarios:
+
+Scenario A: Normal usage.
+
+Scenario B: Higher temperature.
+
+Scenario C: Higher fast-charging share.
+
+Allow users to add, remove and compare scenarios.
+
+Show predicted battery health at:
+
+100 cycles
+250 cycles
+500 cycles
+750 cycles
+1,000 cycles
+
+Every displayed prediction must come from the trained model.
+
+Do not manually generate chart values using an artificial degradation formula.
+
+Explain that these are model-based scenario estimates, not guaranteed future battery outcomes.
+
+==================================================
+12. BATCH PREDICTION SYSTEM
+==================================================
+
+Build a proper batch prediction workflow.
+
+For uploaded or selected datasets:
+
+- Validate the records.
+- Process valid records.
+- Predict each valid record.
+- Classify each prediction.
+- Show a results table.
+- Display batch summary.
+- Calculate average predicted battery health.
+- Identify the lowest predicted health.
+- Identify the highest predicted health.
+- Show condition distribution.
+- Allow sorting and filtering.
+- Export all results.
+
+Preserve invalid records in a separate downloadable error file.
+
+Never discard user-uploaded records without explanation.
+
+==================================================
+13. PDF REPORT GENERATION
+==================================================
+
+This is a major feature.
+
+Create a dedicated REPORT GENERATION CENTRE.
+
+Use ReportLab to create professional downloadable PDF reports.
+
+The reports must look like genuine commercial battery health assessment documents.
+
+Use SATTVA branding.
+
+REPORT TYPES:
+
+A. Individual Battery Health Report.
+
+B. Batch Battery Health Report.
+
+C. Dataset Analysis Report.
+
+INDIVIDUAL REPORT MUST CONTAIN:
+
+1. SATTVA branded cover/header.
+2. Report title.
+3. Unique report ID.
+4. Date and time.
+5. Developer/application branding.
+6. Smartphone diagnostic input details.
+7. Predicted battery health percentage.
+8. Battery condition classification.
+9. Visual battery health indicator.
+10. Input parameter summary.
+11. What-If analysis chart.
+12. Personalised battery-care recommendations.
+13. Model information.
+14. Actual test MAE.
+15. Dataset information.
+16. Prediction methodology.
+17. Important limitations and disclaimer.
+18. SATTVA footer.
+
+BATCH REPORT MUST CONTAIN:
+
+- Batch report overview.
+- Uploaded filename.
+- Total records.
+- Valid records.
+- Invalid records.
+- Successful predictions.
+- Average predicted battery health.
+- Condition distribution.
+- Lowest predicted health.
+- Highest predicted health.
+- Batch visualisations.
+- Individual prediction results for every valid record.
+- Error summary for invalid records.
+- Model information.
+- Disclaimer.
+
+DATASET ANALYSIS REPORT:
+
+- Dataset overview.
+- Dataset statistics.
+- Feature descriptions.
+- Data quality summary.
+- Visualisations.
+- Correlation analysis.
+- Model evaluation.
+
+REPORT DESIGN:
+
+- A4 page format.
+- Professional typography.
+- Warm ivory and forest green colour palette.
+- Emerald headings.
+- Champagne gold accents.
+- Proper margins.
+- Page numbers.
+- Clear tables.
+- Attractive charts.
+- Consistent SATTVA branding.
+
+Provide:
+
+- Download PDF.
+- Export CSV.
+- Regenerate report.
+- Preview report information before download.
+
+Reports must contain genuine results from the current session or stored prediction history.
+
+Do not generate fake information.
+
+==================================================
+14. SATTVA AI — BATTERY ASSISTANT
+==================================================
+
+Create a dedicated conversational assistant named:
+
+SATTVA AI
+
+Tagline:
+
+Your Intelligent Battery Companion.
+
+It should answer questions such as:
+
+- What is battery health?
+- What is a charging cycle?
+- Why does battery health decrease?
+- Does fast charging affect battery degradation?
+- Why is excessive heat harmful?
+- How does smartphone age affect battery health?
+- What does my prediction mean?
+- Explain my latest battery report.
+- What can I do to take better care of my battery?
+
+The assistant should have access to:
+
+- Latest prediction.
+- Current user inputs.
+- Model information.
+- Relevant dataset statistics.
+- Available prediction history.
+
+Use the Gemini API if an API key is supplied through environment variables or Streamlit secrets.
+
+Do not hardcode API keys.
+
+If no Gemini API key is available, provide a useful built-in rule-based battery assistant.
+
+Do not pretend the rule-based assistant is powered by a live Gemini model.
+
+Create a beautiful chat interface with message history and suggested questions.
+
+==================================================
+15. PERSONALised BATTERY RECOMMENDATIONS
+==================================================
+
+Create an intelligent recommendation engine.
+
+Generate suggestions based on the user's actual input values and prediction.
+
+Consider:
+
+HIGH TEMPERATURE:
+Suggest avoiding excessive heat and following the phone manufacturer's temperature guidance.
+
+HIGH FAST-CHARGE SHARE:
+Suggest monitoring charging habits and using compatible charging equipment.
+
+HIGH CHARGE CYCLES:
+Suggest monitoring battery performance.
+
+OLDER SMARTPHONE:
+Suggest tracking battery health periodically.
+
+LOW PREDICTED HEALTH:
+Suggest considering a professional battery inspection.
+
+Show:
+
+- Recommendation title.
+- Reason.
+- Priority.
+- Practical action.
+
+Avoid claiming that recommendations can reverse existing chemical battery degradation.
+
+==================================================
+16. PREDICTION HISTORY
+==================================================
+
+Use SQLite for local prediction history.
+
+Store:
+
+- Unique prediction ID.
+- Date and time.
+- Input source.
+- Charge cycles.
+- Average temperature.
+- Smartphone age.
+- Fast-charge share.
+- Predicted battery health.
+- Condition category.
+
+Features:
+
+- View previous predictions.
+- Search history.
+- Filter by date.
+- Sort by battery health.
+- Open individual prediction details.
+- Compare two predictions.
+- Delete individual entries.
+- Clear history with confirmation.
+- Export history as CSV.
+- Generate a report from an old prediction.
+
+Use proper database handling.
+
+Do not lose history when Streamlit reruns.
+
+==================================================
+17. BATTERY KNOWLEDGE CENTRE
+==================================================
+
+Create an attractive educational section.
+
+Topics:
+
+- Understanding lithium-ion batteries.
+- What is battery capacity?
+- What is a charging cycle?
+- Understanding battery degradation.
+- Temperature and battery performance.
+- Fast charging explained.
+- Battery health versus battery percentage.
+- Battery care best practices.
+- Battery myths versus facts.
+- When to consider battery replacement.
+
+Use expandable sections, illustrations, diagrams and clean educational cards.
+
+==================================================
+18. MODEL INFORMATION AND MODEL LAB
+==================================================
+
+Create a dedicated academic model information page.
+
+Include:
+
+- Dataset description.
+- Synthetic dataset disclosure.
+- Number of records.
+- Feature descriptions.
+- Target variable.
+- Data preprocessing.
+- Feature scaling.
+- Train/test split.
+- MLPRegressor architecture.
+- Hidden layer sizes.
+- Activation function.
+- Solver.
+- Early stopping.
+- Model parameters.
+- Training procedure.
+- Model evaluation.
+
+Display actual:
+
+MAE
+MSE
+RMSE
+R²
+
+Create charts:
+
+- Actual versus predicted values.
+- Residual distribution.
+- Residual scatter plot.
+- Training loss curve.
+- Model evaluation summary.
+
+Explain each metric in beginner-friendly language.
+
+Include a short explanation of:
+
+- What is an MLPRegressor?
+- What is a neural network?
+- What is early stopping?
+- Why do we use StandardScaler?
+- What is MAE?
+- What is overfitting?
+- Why do we split the dataset?
+
+Allow the developer to retrain the model using the built-in training dataset through a clearly labelled, controlled action.
+
+Show training status and results.
+
+Never retrain automatically during ordinary predictions or CSV uploads.
+
+==================================================
+19. SETTINGS
+==================================================
+
+Include:
+
+- Dark mode.
+- Light mode.
+- Temperature unit Celsius/Fahrenheit.
+- Display preferences.
+- Reset preferences.
+- Clear prediction history.
+- Dataset information.
+- Application version.
+- Model status.
+
+Make sure changing the temperature display unit correctly converts the value before passing it into the model, or clearly stores inputs in Celsius internally.
+
+==================================================
+20. ABOUT SATTVA
+==================================================
+
+Include:
+
+Application Name: SATTVA
+
+Sanskrit Name: सत्त्व
+
+Tagline: THE ESSENCE OF BATTERY HEALTH
+
+Developer: Akhila Anish Das
+
+Case Study: 175
+
+Subject: Machine Learning Fundamentals
+
+Module IX – Neural Networks & Model Deployment Basics
+
+Course Outcome: CO5
+
+Add:
+
+- Project introduction.
+- Problem statement.
+- Project objectives.
+- Technology stack.
+- Machine learning methodology.
+- Dataset details.
+- Model details.
+- Project limitations.
+- Future enhancements.
+- Developer credits.
+
+==================================================
+21. PROJECT FILE STRUCTURE
+==================================================
+
+Create this modular architecture:
+
+SATTVA/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── train_model.py
+├── battery_data.csv
+├── .gitignore
+├── .env.example
+│
+├── models/
+│   ├── battery_health_model.pkl
+│   ├── scaler.pkl
+│   └── model_metadata.json
+│
+├── pages/
+│   ├── home.py
+│   ├── analytics.py
+│   ├── manual_prediction.py
+│   ├── builtin_dataset.py
+│   ├── csv_upload.py
+│   ├── what_if.py
+│   ├── sattva_ai.py
+│   ├── recommendations.py
+│   ├── history.py
+│   ├── reports.py
+│   ├── battery_knowledge.py
+│   ├── model_information.py
+│   ├── settings.py
+│   └── about.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── data_generator.py
+│   ├── preprocessing.py
+│   ├── model_utils.py
+│   ├── prediction_engine.py
+│   ├── validation.py
+│   ├── report_generator.py
+│   ├── recommendation_engine.py
+│   ├── database.py
+│   ├── ai_assistant.py
+│   └── visualizations.py
+│
+├── assets/
+│   ├── logo.png
+│   ├── style.css
+│   └── illustrations/
+│
+├── reports/
+│
+└── database/
+    └── sattva.db
+
+Ensure that imports and file paths work correctly.
+
+Do not create unnecessary empty files.
+
+==================================================
+22. README AND DOCUMENTATION
+==================================================
+
+Create a professional README.md containing:
+
+- SATTVA branding.
+- Project overview.
+- Problem statement.
+- Features.
+- Technology stack.
+- Machine learning methodology.
+- Dataset information.
+- Model architecture.
+- Evaluation metrics.
+- Installation instructions.
+- Project structure.
+- Execution commands.
+- Report generation instructions.
+- CSV upload instructions.
+- Screenshots section.
+- Limitations.
+- Future scope.
+
+Include clear installation instructions for macOS.
+
+==================================================
+23. MACOS EXECUTION
+==================================================
+
+The application must run in VS Code on macOS.
+
+Provide exact commands:
+
+python3 -m venv venv
+
+source venv/bin/activate
+
+python3 -m pip install --upgrade pip
+
+python3 -m pip install -r requirements.txt
+
+python3 train_model.py
+
+streamlit run app.py
+
+Make sure all dependencies are installed correctly.
+
+Do not assume that pip or python commands are available without checking the environment.
+
+Use python3 and python3 -m pip.
+
+Provide helpful errors if the trained model is missing.
+
+==================================================
+24. PERFORMANCE, SECURITY AND RELIABILITY
+==================================================
+
+Important engineering requirements:
+
+- Use Streamlit caching appropriately.
+- Avoid unnecessary model retraining.
+- Avoid duplicate model loading.
+- Use session state correctly.
+- Validate user input.
+- Validate uploaded CSV data.
+- Handle missing columns.
+- Handle invalid data types.
+- Handle empty files.
+- Handle large files sensibly.
+- Handle missing model files.
+- Handle database errors.
+- Handle report generation errors.
+- Handle unavailable Gemini API keys.
+- Prevent API keys from appearing in source code.
+- Use safe file handling.
+- Keep user data local by default.
+- Avoid unnecessary external network dependencies.
+- Make the application usable without an internet connection, except optional Gemini AI features.
+
+==================================================
+25. TESTING AND QUALITY ASSURANCE
+==================================================
+
+Before declaring the project complete, verify:
+
+1. Dataset generation works.
+2. Dataset contains approximately 800 records.
+3. No missing values exist in the generated dataset.
+4. Fast-charge share conversion works.
+5. Model training works.
+6. Early stopping is enabled.
+7. Model and scaler save correctly.
+8. Model loads correctly.
+9. Manual predictions work.
+10. Built-in dataset predictions work.
+11. CSV upload works.
+12. CSV validation works.
+13. Invalid records are handled correctly.
+14. Batch predictions work.
+15. What-If chart covers 0–1,000 cycles.
+16. The native Streamlit line chart is implemented.
+17. All charts display correctly.
+18. PDF reports generate correctly.
+19. Batch PDF reports include all valid records.
+20. CSV export works.
+21. SQLite history works.
+22. SATTVA AI handles unavailable API keys.
+23. Navigation works.
+24. Settings work.
+25. The application runs without fatal errors.
+
+Create useful automated tests for the prediction engine, validation and report generation.
+
+Do not claim a test passed unless it was actually run.
+
+==================================================
+26. FINAL DEVELOPMENT INSTRUCTIONS
+==================================================
+
+THIS IS VERY IMPORTANT.
+
+Do not provide just a design description.
+
+Do not provide pseudo-code.
+
+Do not provide incomplete snippets.
+
+Do not omit files.
+
+Do not replace Streamlit with another framework.
+
+Do not replace MLPRegressor.
+
+Do not fabricate model performance metrics.
+
+Do not create decorative buttons that do nothing.
+
+Every button must have working functionality.
+
+Every navigation item must open its corresponding page.
+
+Every chart must use meaningful data.
+
+Every prediction must come from the trained model.
+
+Every PDF report must contain real information.
+
+Every CSV export must work.
+
+The application must have a polished, consistent design.
+
+FIRST:
+
+Plan the complete project architecture.
+
+SECOND:
+
+Generate every required source file with complete code.
+
+THIRD:
+
+Generate the dataset and training pipeline.
+
+FOURTH:
+
+Implement all application pages.
+
+FIFTH:
+
+Implement PDF and CSV report generation.
+
+SIXTH:
+
+Implement SQLite history and SATTVA AI.
+
+SEVENTH:
+
+Test the application and fix errors.
+
+EIGHTH:
+
+Provide the final complete project folder.
+
+If your environment supports creating project files, create the actual files and folders instead of merely printing their contents.
+
+If you cannot create downloadable project files, provide every source file in clearly labelled, complete code blocks.
+
+Do not stop after generating app.py.
+
+Continue until the complete project is delivered.
+
+FINAL GOAL:
+
+SATTVA must be a premium, beautiful, interactive, intelligent, fully functional smartphone battery health estimation platform.
+
+It must satisfy the academic Case Study 175 requirements while providing the experience of a professional commercial software product.
+
+The user should be able to explore the dataset, manually enter smartphone information, upload CSV files, perform individual and batch predictions, understand the results, explore What-If scenarios, interact with SATTVA AI, view prediction history and generate professional PDF reports.
+
+Make SATTVA exceptional in both engineering quality and visual experience.
+
+THE ESSENCE OF BATTERY HEALTH.
+
+SATTVA — BUILT WITH INTELLIGENCE. DESIGNED WITH CARE.

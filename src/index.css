@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --sattva-bg: #F5F2E9;
+    --sattva-surface: #FFFFFF;
+    --sattva-surface-alt: #FAF9F4;
+    --sattva-border: #DCE9DF;
+    --sattva-text: #252D2A;
+    --sattva-text-muted: #75827B;
+    --sattva-primary: #102D27;
+    --sattva-emerald: #176B52;
+    --sattva-emerald-rich: #218565;
+    --sattva-sage: #B8D6C3;
+    --sattva-mint: #E1EEE5;
+    --sattva-gold: #D5B66F;
+    --sattva-gold-muted: #B99A57;
+  }
+
+  .dark {
+    --sattva-bg: #0B211C;
+    --sattva-surface: #102D27;
+    --sattva-surface-alt: #153830;
+    --sattva-border: #1E493F;
+    --sattva-text: #E1EEE5;
+    --sattva-text-muted: #9DB8AA;
+    --sattva-primary: #E1EEE5;
+    --sattva-emerald: #218565;
+    --sattva-emerald-rich: #2CA47E;
+    --sattva-sage: #B8D6C3;
+    --sattva-mint: #163C33;
+    --sattva-gold: #D5B66F;
+    --sattva-gold-muted: #B99A57;
+  }
+
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--sattva-bg);
+    color: var(--sattva-text);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono, .tabular-nums {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom Range Slider Styling */
+input[type="range"].sattva-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sattva-border);
+  outline: none;
+}
+
+input[type="range"].sattva-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #176B52;
+  border: 2px solid #D5B66F;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].sattva-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(23, 107, 82, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(23, 107, 82, 0.5);
+}
