@@ -45,6 +45,22 @@ It analyses four input parameters and predicts battery health as a percentage.
 
 The project also includes a What-If Charge Cycles Analysis, allowing users to explore how estimated battery health changes as charging cycles increase.
 
+## 🌐 Live Deployment
+
+Sattva is deployed and accessible online. Explore the application using the links below:
+
+| Component | Platform | Live URL |
+|---|---|---|
+| Frontend | Vercel | https://sattva-frontend-six.vercel.app |
+| Backend / ML App | Render | https://sattva-the-essence-of-battery-health.onrender.com |
+
+### 🚀 Access Sattva
+
+- **Live Frontend:** [Sattva – The Essence of Battery Health](https://sattva-frontend-six.vercel.app)
+- **Backend / Streamlit ML Application:** [Sattva ML App](https://sattva-the-essence-of-battery-health.onrender.com)
+
+The frontend is hosted on Vercel, while the Streamlit machine learning application is deployed on Render.
+
 ### The Idea Behind SATTVA
 
 The name SATTVA represents clarity, balance, and understanding.
