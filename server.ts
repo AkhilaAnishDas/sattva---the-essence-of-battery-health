@@ -385,10 +385,12 @@ LIVE SESSION CONTEXT:
     });
   }
 
-  const PORT = 3000;
-  app.listen(PORT, "localhost", () => {
-    console.log(`SATTVA Server running on http://localhost:${PORT}`);
-  });
+const PORT = Number(process.env.PORT || 3000);
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`SATTVA Server running on port http://localhost:${PORT}`);
+});
+
 }
 
 startServer();
